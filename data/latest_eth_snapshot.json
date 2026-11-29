@@ -1,8 +1,8 @@
 {
   "anchor": {
     "anchor_age_seconds": null,
-    "local_timestamp": "11/28/2026, 11:35:03 PM",
-    "price": 1643.58,
+    "local_timestamp": "11/29/2026, 9:01:29 AM",
+    "price": 1654.95,
     "product": "ETH-USD",
     "server_timestamps": [
       null,
@@ -13,19 +13,19 @@
     "venue": "Coinbase Advanced Trade REST"
   },
   "clock": {
-    "checked_epoch": 1795930505,
+    "checked_epoch": 1795964491,
     "fresh": false,
-    "fresh_reason": "local_timestamp age 1795930505s > 900",
-    "ts_ct": "2026-11-28T23:35:05-06:00"
+    "fresh_reason": "local_timestamp age 1795964491s > 900",
+    "ts_ct": "2026-11-29T09:01:31-06:00"
   },
   "cross_check": {
     "discrepancy": {
       "diff_pct": 0,
       "level": "none"
     },
-    "price": 1643.58,
+    "price": 1654.95,
     "product": "ETH-USD",
-    "server_timestamp": "2026-11-29T05:35:04.318178317Z",
+    "server_timestamp": "2026-11-29T15:01:30.197016332Z",
     "venue": "Coinbase Exchange public ticker"
   },
   "ratios": {
