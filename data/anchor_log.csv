@@ -6038,3 +6038,4 @@ ts_ct,anchor,used,age_sec,cross_price,disc_level,disc_diff_pct
 "2026-12-18T00:13:35-06:00",1430.56,"last_trade","",1430.64,"none",0.005592059275839132,false,"local_timestamp age 1797574415s > 900"
 "2026-12-18T07:38:07-06:00",1424.36,"last_trade","",1424.36,"none",0,false,"local_timestamp age 1797601087s > 900"
 "2026-12-18T12:37:55-06:00",1500.2,"last_trade","",1500.19,"none",0.0006665800112645959,false,"local_timestamp age 1797619075s > 900"
+"2026-12-18T16:37:36-06:00",1514.49,"last_trade","",1514.32,"none",0.011225530819039342,false,"local_timestamp age 1797633456s > 900"
